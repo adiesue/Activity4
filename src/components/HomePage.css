@@ -1,0 +1,115 @@
+.home-page {
+    animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.home-hero {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.home-title {
+    font-size: 2.8rem;
+    background: linear-gradient(135deg, #a78bfa, #60a5fa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.6rem;
+}
+
+.home-subtitle {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 1.05rem;
+}
+
+.concepts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.concept-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 1.8rem;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.concept-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(167, 139, 250, 0.3);
+}
+
+.concept-icon {
+    font-size: 2rem;
+    margin-bottom: 0.8rem;
+}
+
+.concept-card h2 {
+    font-size: 1.25rem;
+    color: #a78bfa;
+    margin-bottom: 0.75rem;
+}
+
+.concept-card p {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+}
+
+.concept-card code {
+    background: rgba(167, 139, 250, 0.12);
+    color: #a78bfa;
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-family: 'Courier New', monospace;
+}
+
+.code-block {
+    background: rgba(0, 0, 0, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 10px;
+    padding: 1rem;
+    margin-top: 1rem;
+    overflow-x: auto;
+}
+
+.code-block pre {
+    font-family: 'Courier New', monospace;
+    font-size: 0.8rem;
+    color: #93c5fd;
+    white-space: pre;
+    line-height: 1.6;
+}
+
+.concept-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 0.5rem;
+}
+
+.concept-list li {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 0.88rem;
+    padding: 0.35rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    line-height: 1.5;
+}
+
+.concept-list li:last-child {
+    border-bottom: none;
+}

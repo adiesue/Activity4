@@ -1,0 +1,65 @@
+.billing-details h2 {
+    font-size: 1.2rem;
+    color: #60a5fa;
+    margin-bottom: 1.4rem;
+}
+
+.animate-in {
+    animation: slideIn 0.35s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.billing-table {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.billing-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.billing-label {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 0.9rem;
+}
+
+.billing-value {
+    color: #e2e8f0;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.billing-total {
+    border-bottom: none;
+    margin-top: 0.5rem;
+    padding-top: 1rem;
+    border-top: 2px solid rgba(167, 139, 250, 0.3);
+}
+
+.billing-total .billing-label {
+    color: #a78bfa;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.total-amount {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #a78bfa;
+}
